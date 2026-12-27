@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="图片 / PDF 转换器"
+        android:textSize="22sp"
+        android:paddingBottom="24dp" />
+
+    <Button
+        android:id="@+id/btnImg2Pdf"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="图片 → PDF" />
+
+    <Button
+        android:id="@+id/btnPdf2Img"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="PDF → 图片（打包 ZIP）" />
+
+    <Button
+        android:id="@+id/btnMerge"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="合并多个 PDF" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="24dp"
+        android:textSize="13sp"
+        android:text="使用系统文件选择器，无需存储权限。\n选择文件后，会再让你选择保存位置。" />
+</LinearLayout>
